@@ -1,0 +1,8 @@
+numpy
+pandas
+xarray
+rasterio
+geopandas
+scipy
+scikit-learn
+pyyaml
