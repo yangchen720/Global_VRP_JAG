@@ -1,0 +1,9 @@
+period:
+  start_year: 2000
+  end_year: 2022
+
+grid:
+  target_resolution_deg: 0.05
+
+vrp:
+  habitat_quantile: 0.90
